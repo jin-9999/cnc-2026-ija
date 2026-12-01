@@ -1,0 +1,12 @@
+# 1~2단계 프로그램의 의존성
+#
+# discord_bot.py(2단계 Discord 알림)도 표준 라이브러리만 사용합니다.
+#   - urllib.request (Webhook POST 전송)
+#   - json, re, argparse, pathlib ...
+#
+# 이 프로그램은 Python 표준 라이브러리만 사용합니다.
+#   - urllib.request  (HTTP 요청)
+#   - xml.etree.ElementTree (Atom 피드 파싱)
+#   - json, hashlib, argparse, datetime, pathlib ...
+#
+# 따라서 pip으로 설치할 패키지가 없습니다. (Python 3.11 이상 권장, 실제 확인 버전 3.14.10)

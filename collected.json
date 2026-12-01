@@ -1,0 +1,40 @@
+{
+  "source_id": "geeknews",
+  "title": "GeekNews 최신 개발 뉴스",
+  "source_name": "GeekNews",
+  "source_url": "https://news.hada.io/rss/news",
+  "license": null,
+  "collected_at": "2026-12-01T10:51:54Z",
+  "items": [
+    {
+      "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+      "detail": "게시 시각 2026-12-01 17:37 (KST)",
+      "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date_kst": "2026-12-01 17:37"
+    },
+    {
+      "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
+      "detail": "게시 시각 2026-12-01 17:31 (KST)",
+      "url": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date_kst": "2026-12-01 17:31"
+    },
+    {
+      "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+      "detail": "게시 시각 2026-12-01 15:32 (KST)",
+      "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date_kst": "2026-12-01 15:32"
+    },
+    {
+      "title": "Show GN: 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다",
+      "detail": "게시 시각 2026-12-01 15:09 (KST)",
+      "url": "https://news.hada.io/topic?id=38182&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date_kst": "2026-12-01 15:09"
+    },
+    {
+      "title": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지와 고친 방법",
+      "detail": "게시 시각 2026-12-01 15:03 (KST)",
+      "url": "https://news.hada.io/topic?id=38181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date_kst": "2026-12-01 15:03"
+    }
+  ]
+}
